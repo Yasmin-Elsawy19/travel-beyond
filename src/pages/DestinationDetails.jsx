@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { toast } from "react-hot-toast";
 
-import destinations from "../data/destinations";
+import destinations from "../data/Data";
 import { useFavorites } from "../context/FavoritesContext";
 import { useTrip } from "../context/TripContext";
 

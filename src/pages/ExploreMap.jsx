@@ -1,5 +1,5 @@
 import MapView from "../components/MapView";
-import destinations from "../data/destinations";
+import destinations from "../data/Data";
 
 const ExploreMap = () => {
   return (

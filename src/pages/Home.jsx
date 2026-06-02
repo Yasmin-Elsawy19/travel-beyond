@@ -3,7 +3,7 @@ import MoodSection from "../components/MoodSection";
 import HiddenGems from "../components/HiddenGems";
 import Footer from "../components/Footer";
 import DestinationCard from "../components/DestinationCard";
-import destinations from "../data/destinations";
+import destinations from "../data/Data";
 import StatsSection from "../components/StatsSection";
 import RecentlyViewed from "../components/RecentlyViewed";
  
