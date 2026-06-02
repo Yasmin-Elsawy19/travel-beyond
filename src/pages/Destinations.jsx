@@ -1,7 +1,7 @@
 import { useState } from "react";
 import DestinationCard from "../components/DestinationCard";
 import SearchBar from "../components/SearchBar";
-import destinations from "../data/destinations";
+import destinations from "../data/Data";
 
 const Destinations = () => {
   const [search, setSearch] = useState("");
